@@ -2,11 +2,13 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Mihiretu%20Yeshi&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20Student&descAlignY=60&descSize=18" alt="Mihiretu Yeshi, Software Engineering Student" />
 
-### Aspiring Full-Stack Developer · Future AI Engineer
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Aspiring+Full-Stack+Developer;Future+AI+Engineer;Building+software+that+solves+real+problems" alt="Aspiring Full-Stack Developer, Future AI Engineer, building software that solves real problems" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-yeshi--830-181717?style=for-the-badge&logo=github)](https://github.com/yeshi-830)
 ![Location](https://img.shields.io/badge/Location-Ethiopia-2c5364?style=for-the-badge)
 ![Graduation](https://img.shields.io/badge/Graduation-2027-203a43?style=for-the-badge)
+
+[About](#-about-me) · [Tech Stack](#%EF%B8%8F-tech-stack) · [Projects](#-featured-projects) · [Roadmap](#%EF%B8%8F-my-roadmap) · [Stats](#-github-statistics)
 
 </div>
 
@@ -20,6 +22,16 @@ I'm a Software Engineering student at **Injibara University, Ethiopia**, passion
 - 🧠 Improving my **Python, JavaScript** and software engineering skills
 - 🔐 Curious about **Cybersecurity**
 - 🎯 Goal: become a professional software engineer who builds impactful solutions
+
+```python
+mihiretu = {
+    "role": "Software Engineering Student",
+    "university": "Injibara University, Ethiopia",
+    "graduation": 2027,
+    "interests": ["Full-Stack Development", "AI Engineering", "Cybersecurity"],
+    "improving": ["Python", "JavaScript", "Software Engineering"],
+}
+```
 
 ---
 
@@ -92,12 +104,27 @@ Learning paths, challenges, projects and personal development.
 
 ---
 
+## 🗺️ My Roadmap
+
+```mermaid
+flowchart LR
+    A["Now<br/>Python, JavaScript,<br/>DSA, Databases"] --> B["Next<br/>Backend Architecture,<br/>Security Fundamentals"]
+    B --> C["Then<br/>AI and<br/>Machine Learning"]
+    C --> D["Goal<br/>Professional<br/>Software Engineer"]
+```
+
+---
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=yeshi-830&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yeshi-830&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+<img height="170" src="https://streak-stats.demolab.com?user=yeshi-830&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yeshi-830&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" />
 
 </div>
 
