@@ -1,14 +1,15 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Mihiretu%20Yeshi&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20Student&descAlignY=60&descSize=18" alt="Mihiretu Yeshi, Software Engineering Student" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3b73,100:7c3aed&height=230&section=header&text=Mihiretu%20Yeshi&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20Student&descAlignY=60&descSize=18" alt="Mihiretu Yeshi, Software Engineering Student" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Aspiring+Full-Stack+Developer;Future+AI+Engineer;Building+software+that+solves+real+problems" alt="Aspiring Full-Stack Developer, Future AI Engineer, building software that solves real problems" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-yeshi--830-181717?style=for-the-badge&logo=github)](https://github.com/yeshi-830)
 ![Location](https://img.shields.io/badge/Location-Ethiopia-2c5364?style=for-the-badge)
 ![Graduation](https://img.shields.io/badge/Graduation-2027-203a43?style=for-the-badge)
+![Profile views](https://komarev.com/ghpvc/?username=yeshi-830&style=for-the-badge&color=2c5364&label=PROFILE+VIEWS)
 
-[About](#-about-me) · [Tech Stack](#%EF%B8%8F-tech-stack) · [Projects](#-featured-projects) · [Roadmap](#%EF%B8%8F-my-roadmap) · [Stats](#-github-statistics)
+[About](#-about-me) · [For Employers](#-for-employers) · [Projects](#-featured-projects) · [Tech Stack](#%EF%B8%8F-tech-stack) · [Roadmap](#%EF%B8%8F-my-roadmap) · [Stats](#-github-statistics)
 
 </div>
 
@@ -16,7 +17,11 @@
 
 ## 👋 About Me
 
-I'm a Software Engineering student at **Injibara University, Ethiopia**, passionate about building technology that solves real-world problems and makes people's lives easier. I believe in continuous learning, practical problem-solving and turning ideas into useful software.
+> ### *"I don't want to just write code. I want to build things that make life easier."*
+
+I'm a Software Engineering student at **Injibara University, Ethiopia** 🇪🇹. What drives me is simple: **real problems deserve real solutions.** Traffic that needs managing, a cafeteria that needs organizing, agriculture that needs connecting. These are the ideas I turn into software.
+
+I'm not finished learning, and I don't plan to be. **Every project is a step, every bug is a lesson, and every day is a chance to get better.**
 
 - 💻 Interested in **Full-Stack Development** and **AI Engineering**
 - 🧠 Improving my **Python, JavaScript** and software engineering skills
@@ -35,15 +40,19 @@ mihiretu = {
 
 ---
 
-## 🛠️ Tech Stack
+## 💼 For Employers
 
-| Area | Tools |
+> **Open to internships and junior developer opportunities.**
+> Give me a real problem, and I'll bring curiosity, commitment and a willingness to learn.
+
+| What you need | What I've worked on |
 |:--|:--|
-| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react" alt="HTML5, CSS3, JavaScript, TypeScript, React" /> |
-| **Mobile** | ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,python" alt="Node.js, Express.js, Python" /> ![REST APIs](https://img.shields.io/badge/REST_APIs-2c5364?style=for-the-badge) |
-| **Database** | <img src="https://skillicons.dev/icons?i=mysql,sqlite" alt="MySQL, SQLite" /> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code" /> |
+| **Full-stack development** | [Cafeteria Management System](https://github.com/yeshi-830/cafeteria): orders, menus, inventory and staff |
+| **Dashboards for real-world problems** | [Aykel Connect](https://github.com/yeshi-830/Smart-City-Traffic-System): traffic, intersections and incidents |
+| **Mobile development** | AgriConnect: agricultural connectivity |
+| **Growth mindset** | Currently learning AI, backend architecture and cybersecurity |
+
+📩 **Interested?** [Send me a message here](https://github.com/yeshi-830/yeshi-830/issues/new?title=Opportunity+for+Mihiretu)
 
 ---
 
@@ -94,6 +103,18 @@ Learning paths, challenges, projects and personal development.
 
 ---
 
+## 🛠️ Tech Stack
+
+| Area | Tools |
+|:--|:--|
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react" alt="HTML5, CSS3, JavaScript, TypeScript, React" /> |
+| **Mobile** | ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,python" alt="Node.js, Express.js, Python" /> ![REST APIs](https://img.shields.io/badge/REST_APIs-2c5364?style=for-the-badge) |
+| **Database** | <img src="https://skillicons.dev/icons?i=mysql,sqlite" alt="MySQL, SQLite" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code" /> |
+
+---
+
 ## 📚 Currently Learning
 
 | Programming & AI | Engineering | Security |
@@ -101,6 +122,18 @@ Learning paths, challenges, projects and personal development.
 | Advanced Python | Backend Architecture | Cybersecurity Fundamentals |
 | AI & Machine Learning | Database Design | |
 | Data Structures & Algorithms | Software Engineering Best Practices | |
+
+---
+
+<details>
+<summary><b>⚡ Click to see how I work</b></summary>
+<br/>
+
+- 🔁 **Learn continuously**
+- 🧩 **Solve practical problems**
+- 🛠️ **Turn ideas into useful software**
+
+</details>
 
 ---
 
@@ -130,14 +163,29 @@ flowchart LR
 
 ---
 
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yeshi-830/yeshi-830/output/snake-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/yeshi-830/yeshi-830/output/snake.svg" alt="Animated snake eating my contribution graph" />
+</picture>
+
+</div>
+
+---
+
 <div align="center">
 
 ### 💡 My Philosophy
 
 *Don't just learn technology. Use technology to solve real problems.*
 
+### 🚀 *My story is still being written. Let's build the next chapter together.*
+
 **Thanks for visiting my profile! ⭐**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:1f3b73,100:0d1117&height=100&section=footer" alt="" />
 
 </div>
